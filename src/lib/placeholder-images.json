@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user-avatar",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1590086782792-42dd2350140d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEwMzE4OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "car-1",
+      "description": "Volkswagen Virtus",
+      "imageUrl": "https://images.unsplash.com/photo-1722088386429-3c5a5afa77e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzZWRhbiUyMGNhcnxlbnwwfHx8fDE3NjA5NzM0MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sedan car"
+    },
+    {
+      "id": "car-2",
+      "description": "Volkswagen Taigun",
+      "imageUrl": "https://images.unsplash.com/photo-1704246125646-cfdf0cb6d2b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdXYlMjBjYXJ8ZW58MHx8fHwxNzYwOTk1MDc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "suv car"
+    },
+    {
+      "id": "car-3",
+      "description": "Volkswagen Tiguan",
+      "imageUrl": "https://images.unsplash.com/photo-1615908397724-6dc711db34a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBzdXZ8ZW58MHx8fHwxNzYxMDU4ODI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury suv"
+    },
+    {
+      "id": "document-scan",
+      "description": "Scanned document",
+      "imageUrl": "https://images.unsplash.com/photo-1635231152740-dcfba853f33d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0ZXh0JTIwZG9jdW1lbnR8ZW58MHx8fHwxNzYxMDU4ODI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "text document"
+    }
+  ]
 }
