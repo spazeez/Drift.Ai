@@ -8,7 +8,7 @@ import { Toaster } from '@/components/ui/toaster';
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 
 export const metadata: Metadata = {
-  title: 'AutoVerseAI',
+  title: 'Drift.Ai',
   description: 'AI-integrated automotive enterprise solution for Volkswagen India',
 };
 

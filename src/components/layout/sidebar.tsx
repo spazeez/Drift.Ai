@@ -57,7 +57,7 @@ const AppSidebar = () => {
           <Car className="size-8 text-primary" />
           <div className="flex flex-col">
             <h2 className="text-lg font-semibold tracking-tighter font-headline">
-              AutoVerseAI
+              Drift.Ai
             </h2>
             <p className="text-xs text-muted-foreground">by Volkswagen</p>
           </div>
