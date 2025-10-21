@@ -30,6 +30,36 @@ export const vehicles = [
       { date: '2024-01-12', service: 'Ad-hoc', notes: 'AC cooling coil cleaned.' },
     ]),
   },
+  {
+    id: 'VW-POL-003',
+    name: 'Volkswagen Polo Highline Plus',
+    telematicsData: JSON.stringify({
+      mileage: 89123,
+      engineTemp: 95,
+      oilLife: '25%',
+      tirePressure: { fl: 32, fr: 33, rl: 32, rr: 32 },
+      fuelLevel: '40%',
+    }),
+    historicalServiceData: JSON.stringify([
+      { date: '2022-11-25', service: '60,000km service', notes: 'Major service, timing belt replaced.' },
+      { date: '2023-08-15', service: '75,000km service', notes: 'Oil change, air filter replacement.' },
+      { date: '2024-02-20', service: 'Ad-hoc', notes: 'Battery replacement.' },
+    ]),
+  },
+  {
+    id: 'VW-TIG-004',
+    name: 'Volkswagen Tiguan Elegance',
+    telematicsData: JSON.stringify({
+      mileage: 15345,
+      engineTemp: 90,
+      oilLife: '90%',
+      tirePressure: { fl: 36, fr: 36, rl: 37, rr: 37 },
+      fuelLevel: '95%',
+    }),
+    historicalServiceData: JSON.stringify([
+      { date: '2024-03-01', service: '15,000km service', notes: 'First service, all checks passed.' },
+    ]),
+  },
 ];
 
 export const telematicsHistory = {
@@ -72,5 +102,19 @@ export const recommendations = [
     description: 'A critical software update is available for your infotainment system. Please book a service appointment.',
     image: 'car-3',
     cta: 'Book Now',
+  },
+  {
+    id: 4,
+    title: 'Monsoon Season Check-up',
+    description: 'Ensure your vehicle is ready for the rains. Special package for wiper blades, tires, and brake checks.',
+    image: 'car-4',
+    cta: 'View Offer',
+  },
+  {
+    id: 5,
+    title: 'New: All-Weather Floor Mats',
+    description: 'Protect your car\'s interior with our durable and stylish all-weather floor mats. Perfect for any season.',
+    image: 'car-5',
+    cta: 'Shop Now',
   },
 ];

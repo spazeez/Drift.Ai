@@ -1,5 +1,6 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Car, AlertTriangle, Wrench } from 'lucide-react';
+import { vehicles } from '@/lib/data';
 
 const VehicleStatus = () => {
   return (
@@ -10,7 +11,7 @@ const VehicleStatus = () => {
           <Car className="h-4 w-4 text-muted-foreground" />
         </CardHeader>
         <CardContent>
-          <div className="text-2xl font-bold">2</div>
+          <div className="text-2xl font-bold">{vehicles.length}</div>
           <p className="text-xs text-muted-foreground">Managed in your garage</p>
         </CardContent>
       </Card>

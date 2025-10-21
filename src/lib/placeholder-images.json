@@ -29,6 +29,18 @@
       "description": "Scanned document",
       "imageUrl": "https://images.unsplash.com/photo-1635231152740-dcfba853f33d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0ZXh0JTIwZG9jdW1lbnR8ZW58MHx8fHwxNzYxMDU4ODI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "text document"
+    },
+    {
+      "id": "car-4",
+      "description": "Car in the rain",
+      "imageUrl": "https://images.unsplash.com/photo-1551583899-51b0a7a9a19a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBpbiUyMHJhaW58ZW58MHx8fHwxNzYxMDYxMzAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car rain"
+    },
+    {
+      "id": "car-5",
+      "description": "Car interior accessories",
+      "imageUrl": "https://images.unsplash.com/photo-1563720231994-3a7a23395995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBpbnRlcmlvciUyMGFjY2Vzc29yaWVzfGVufDB8fHx8MTc2MTA2MTMzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car interior"
     }
   ]
 }
