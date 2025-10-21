@@ -41,6 +41,18 @@
       "description": "Car interior accessories",
       "imageUrl": "https://images.unsplash.com/photo-1563720231994-3a7a23395995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBpbnRlcmlvciUyMGFjY2Vzc29yaWVzfGVufDB8fHx8MTc2MTA2MTMzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "car interior"
+    },
+    {
+      "id": "car-detailing",
+      "description": "Car detailing",
+      "imageUrl": "https://images.unsplash.com/photo-1607246482312-3004b3a53982?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXIlMjBkZXRhaWxpbmd8ZW58MHx8fHwxNzYxMDYxNTU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car detailing"
+    },
+    {
+      "id": "roadside-assistance",
+      "description": "Roadside assistance",
+      "imageUrl": "https://images.unsplash.com/photo-1621362423329-3a3f5b871788?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0b3clMjB0cnVja3xlbnwwfHx8fDE3NjEwNjE1ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tow truck"
     }
   ]
 }

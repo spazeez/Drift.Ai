@@ -15,6 +15,7 @@ import {
   FileText,
   Car,
   ChevronRight,
+  BarChart,
 } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -42,6 +43,11 @@ const AppSidebar = () => {
       href: '/documents',
       label: 'Documents',
       icon: FileText,
+    },
+    {
+      href: '/ai-metrics',
+      label: 'AI Metrics',
+      icon: BarChart,
     },
   ];
   return (
